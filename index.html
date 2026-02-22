@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Farhaan Hussain | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+        }
+
+        header {
+            background: rgba(0,0,0,0.4);
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero {
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #cbd5e1;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            margin: 20px auto;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 5px;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Farhaan Hussain</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hello, I'm Farhaan Hussain 👋</h2>
+    <p>2nd Year BTECH CSE Student</p>
+    <p>Passionate about Cloud ☁️ and DevOps ⚙️</p>
+</section>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I'm a Computer Science student passionate about building scalable systems,
+            cloud infrastructure, and DevOps automation.
+        </p>
+
+        <p>
+            My goal is to become a Cloud Engineer and DevOps Specialist,
+            working with technologies like AWS, Docker, Kubernetes, and CI/CD pipelines.
+        </p>
+
+        <p>
+            I enjoy learning new technologies and building real-world projects.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+
+        <input type="text" placeholder="Your Name"><br>
+
+        <input type="email" placeholder="Your Email"><br>
+
+        <textarea rows="5" placeholder="Your Message"></textarea><br>
+
+        <button onclick="contactMessage()">Send Message</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Farhaan Hussain | Portfolio</p>
+</footer>
+
+<script>
+    function contactMessage() {
+        alert("Thank you! Your message has been received.");
+    }
+</script>
+
+</body>
+</html>
